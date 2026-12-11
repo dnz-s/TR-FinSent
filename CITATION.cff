@@ -4,6 +4,8 @@ title: "TR-FinSent: A Turkish Financial Sentiment Lexicon"
 type: dataset
 version: 1.0.0
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25092642"
+repository-code: "https://github.com/dnz-s/TR-FinSent"
 keywords:
   - sentiment analysis
   - lexicon
@@ -17,7 +19,6 @@ authors:
     orcid: "https://orcid.org/0000-0002-6223-9450"
   - family-names: "Coşkun"
     given-names: "Metin"
-    orcid: "https://orcid.org/0000-0002-3110-8650"
 preferred-citation:
   type: article
   authors:

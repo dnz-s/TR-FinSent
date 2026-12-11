@@ -19,6 +19,8 @@ If you use TR-FinSent, please cite:
 
 A machine-readable citation is provided in `CITATION.cff` (GitHub: *Cite this repository*).
 
+The lexicon is archived on Zenodo: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25092642.svg)](https://doi.org/10.5281/zenodo.25092642) (DOI for all versions; resolves to the latest release).
+
 ## Repository contents
 
 ```
