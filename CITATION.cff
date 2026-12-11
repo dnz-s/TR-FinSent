@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use TR-FinSent, please cite the article below."
+title: "TR-FinSent: A Turkish Financial Sentiment Lexicon"
+type: dataset
+version: 1.0.0
+license: CC-BY-4.0
+keywords:
+  - sentiment analysis
+  - lexicon
+  - Turkish
+  - finance
+  - social media
+  - Borsa Istanbul
+authors:
+  - family-names: "Sevinç"
+    given-names: "Deniz"
+    orcid: "https://orcid.org/0000-0002-6223-9450"
+  - family-names: "Coşkun"
+    given-names: "Metin"
+    orcid: "https://orcid.org/0000-0002-3110-8650"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Sevinç"
+      given-names: "Deniz"
+    - family-names: "Coşkun"
+      given-names: "Metin"
+  title: "The impact of social media and internet forums posts on the stock market dynamics: a sentiment analysis using a lexical approach in Borsa İstanbul"
+  journal: "Applied Economics"
+  volume: 58
+  issue: 18
+  start: 3490
+  end: 3502
+  year: 2026
+  doi: "10.1080/00036846.2025.2486791"

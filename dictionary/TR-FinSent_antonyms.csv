@@ -1,0 +1,40 @@
+Word_A,Word_B,Relation
+tavan,taban,antonym
+tavan serisi,taban serisi,antonym
+tavan olmak,taban olmak,antonym
+tavana gitmek,tabana gitmek,antonym
+tavanda kalmak,tabanda kalmak,antonym
+al,sat,antonym
+al sinyali,sat sinyali,antonym
+alım sinyali,satış sinyali,antonym
+boğa,ayı,antonym
+boğa piyasası,ayı piyasası,antonym
+🐂,🐻,antonym
+yükselmek,düşmek,antonym
+yükseliş trendi,düşüş trendi,antonym
+kâr,zarar,antonym
+kâra geçmek,zarar etmek,antonym
+kazanç,kayıp,antonym
+kazanmak,kaybetmek,antonym
+değer kazanmak,değer kaybetmek,antonym
+yeşil,kırmızı,antonym
+yeşil mum,kırmızı mum,antonym
+🟩,🟥,antonym
+📈,📉,antonym
+👍,👎,antonym
+long,short,antonym
+güçlü bilanço,zayıf bilanço,antonym
+iyi bilanço,kötü bilanço,antonym
+iyimser,kötümser,antonym
+iyimserlik,kötümserlik,antonym
+olumlu,olumsuz,antonym
+pozitif,negatif,antonym
+iyi,kötü,antonym
+başarılı,başarısız,antonym
+başarı,başarısızlık,antonym
+büyümek,küçülmek,antonym
+güven,güvensizlik,antonym
+umut,umutsuzluk,antonym
+mutlu,mutsuz,antonym
+sevinç,üzüntü,antonym
+artış,azalış,antonym
